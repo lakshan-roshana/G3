@@ -1274,3 +1274,88 @@
 [2025-11-12 21:44:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
 [2025-11-12 21:44:57] [API_SUCCESS] Weather API fetch successful | Weather data fetched successfully for London
 [2025-11-12 21:44:57] [API_SUCCESS] Weather API fetch successful | Broadcast #30 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:45:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:45:27] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:45:27] [API_SUCCESS] Weather API fetch successful | Broadcast #31 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:45:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:45:57] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:45:57] [API_SUCCESS] Weather API fetch successful | Broadcast #32 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:46:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:46:27] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:46:27] [API_SUCCESS] Weather API fetch successful | Broadcast #33 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:46:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:46:57] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:46:57] [API_SUCCESS] Weather API fetch successful | Broadcast #34 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:47:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:47:27] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:47:27] [API_SUCCESS] Weather API fetch successful | Broadcast #35 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:47:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:47:57] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:47:57] [API_SUCCESS] Weather API fetch successful | Broadcast #36 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:48:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:48:27] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:48:27] [API_SUCCESS] Weather API fetch successful | Broadcast #37 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:48:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:48:57] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:48:57] [API_SUCCESS] Weather API fetch successful | Broadcast #38 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:49:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:49:27] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:49:27] [API_SUCCESS] Weather API fetch successful | Broadcast #39 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:49:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:49:58] [API_SUCCESS] Weather API fetch successful | Weather data fetched successfully for London
+[2025-11-12 21:49:58] [API_SUCCESS] Weather API fetch successful | Broadcast #40 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:50:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:50:28] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:50:28] [API_SUCCESS] Weather API fetch successful | Broadcast #41 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:50:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:50:58] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:50:58] [API_SUCCESS] Weather API fetch successful | Broadcast #42 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:51:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:51:28] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:51:28] [API_SUCCESS] Weather API fetch successful | Broadcast #43 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:51:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:51:58] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:51:58] [API_SUCCESS] Weather API fetch successful | Broadcast #44 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:52:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:52:28] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:52:28] [API_SUCCESS] Weather API fetch successful | Broadcast #45 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:52:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:52:58] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:52:58] [API_SUCCESS] Weather API fetch successful | Broadcast #46 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:53:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:53:28] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:53:28] [API_SUCCESS] Weather API fetch successful | Broadcast #47 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:53:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:53:58] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:53:58] [API_SUCCESS] Weather API fetch successful | Broadcast #48 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:54:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:54:28] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:54:28] [API_SUCCESS] Weather API fetch successful | Broadcast #49 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:54:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:55:07] [API_SUCCESS] Weather API fetch successful | Weather data fetched successfully for London
+[2025-11-12 21:55:07] [API_SUCCESS] Weather API fetch successful | Broadcast #50 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:55:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:55:37] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:55:37] [API_SUCCESS] Weather API fetch successful | Broadcast #51 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:55:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:56:07] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:56:07] [API_SUCCESS] Weather API fetch successful | Broadcast #52 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:56:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:56:37] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:56:37] [API_SUCCESS] Weather API fetch successful | Broadcast #53 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:56:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:57:07] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:57:07] [API_SUCCESS] Weather API fetch successful | Broadcast #54 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:57:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:57:37] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:57:37] [API_SUCCESS] Weather API fetch successful | Broadcast #55 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:57:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:58:07] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:58:07] [API_SUCCESS] Weather API fetch successful | Broadcast #56 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:58:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:58:37] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:58:37] [API_SUCCESS] Weather API fetch successful | Broadcast #57 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:58:49] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
+[2025-11-12 21:59:07] [API_SUCCESS] Weather API fetch successful | Weather data retrieved from cache for London
+[2025-11-12 21:59:07] [API_SUCCESS] Weather API fetch successful | Broadcast #58 completed: 1 successful, 0 failed, 1 total clients
+[2025-11-12 21:59:19] [MONITORING] Periodic check | Active clients: 1 | API failures: 0
